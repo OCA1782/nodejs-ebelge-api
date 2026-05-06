@@ -1,0 +1,35 @@
+{
+  "type": "E_FATURA",
+  "scenario": "BASIC",
+  "issueDate": "2026-05-06",
+  "currency": "TRY",
+  "supplier": {
+    "taxNo": "1234567890",
+    "title": "ABC Yazilim A.S.",
+    "email": "info@abc.com",
+    "address": "Kocaeli, Turkiye"
+  },
+  "customer": {
+    "taxNo": "9876543210",
+    "title": "XYZ Musteri Ltd.",
+    "email": "finance@xyz.com",
+    "address": "Istanbul, Turkiye"
+  },
+  "notes": "Test e-fatura belgesi",
+  "lines": [
+    {
+      "itemName": "Yazilim Gelistirme Hizmeti",
+      "quantity": 2,
+      "unitCode": "C62",
+      "unitPrice": 1500,
+      "taxPercent": 20
+    },
+    {
+      "itemName": "Bakim Destek Hizmeti",
+      "quantity": 1,
+      "unitCode": "C62",
+      "unitPrice": 500,
+      "taxPercent": 20
+    }
+  ]
+}

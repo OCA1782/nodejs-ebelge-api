@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ebelge-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ebelge_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ebelge_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ebelge_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  ebelge_pgdata:
